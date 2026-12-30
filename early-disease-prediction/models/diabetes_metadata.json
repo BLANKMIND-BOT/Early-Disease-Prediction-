@@ -1,0 +1,162 @@
+{
+  "disease": "Type 2 Diabetes Mellitus",
+  "version": "1.0",
+  "champion_model": "XGBoost",
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age",
+    "Glucose_Insulin_Ratio",
+    "Metabolic_Load_Index",
+    "Insulin_BMI_Ratio",
+    "Elevated_BP_Flag"
+  ],
+  "raw_features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "benchmark_summary": {
+    "LogisticRegression": {
+      "cv_roc_auc_mean": 0.8439,
+      "cv_roc_auc_std": 0.0175,
+      "test_roc_auc": 0.8137,
+      "test_pr_auc": 0.6571,
+      "test_brier_score": 0.1732,
+      "test_sensitivity": 0.5556,
+      "test_specificity": 0.78,
+      "test_f1": 0.566
+    },
+    "RandomForest": {
+      "cv_roc_auc_mean": 0.8373,
+      "cv_roc_auc_std": 0.0257,
+      "test_roc_auc": 0.8256,
+      "test_pr_auc": 0.7063,
+      "test_brier_score": 0.1653,
+      "test_sensitivity": 0.6852,
+      "test_specificity": 0.8,
+      "test_f1": 0.6667
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.8212,
+      "cv_roc_auc_std": 0.0221,
+      "test_roc_auc": 0.8424,
+      "test_pr_auc": 0.7344,
+      "test_brier_score": 0.1567,
+      "test_sensitivity": 0.6481,
+      "test_specificity": 0.82,
+      "test_f1": 0.6542
+    },
+    "LightGBM": {
+      "cv_roc_auc_mean": 0.8272,
+      "cv_roc_auc_std": 0.0227,
+      "test_roc_auc": 0.827,
+      "test_pr_auc": 0.6945,
+      "test_brier_score": 0.1617,
+      "test_sensitivity": 0.6111,
+      "test_specificity": 0.81,
+      "test_f1": 0.6226
+    }
+  },
+  "champion_test_metrics": {
+    "roc_auc": 0.8424074074074074,
+    "pr_auc": 0.7343974869487293,
+    "brier_score": 0.15667050780571337,
+    "accuracy": 0.7597402597402597,
+    "balanced_accuracy": 0.7340740740740741,
+    "sensitivity_recall": 0.6481481481481481,
+    "specificity": 0.82,
+    "precision": 0.660377358490566,
+    "f1_score": 0.6542056074766355,
+    "confusion_matrix": {
+      "true_negatives": 82,
+      "false_positives": 18,
+      "false_negatives": 19,
+      "true_positives": 35
+    }
+  },
+  "decision_curve_analysis": {
+    "thresholds": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8
+    ],
+    "model_net_benefit": [
+      0.3165,
+      0.2886,
+      0.2708,
+      0.2532,
+      0.2186,
+      0.2032,
+      0.1978,
+      0.1775,
+      0.1316,
+      0.1104,
+      0.0916,
+      0.0422,
+      0.0473,
+      0.0693,
+      -0.0,
+      0.0
+    ],
+    "treat_all_net_benefit": [
+      0.3165,
+      0.2785,
+      0.2361,
+      0.1883,
+      0.1342,
+      0.0724,
+      0.001,
+      -0.0823,
+      -0.1806,
+      -0.2987,
+      -0.443,
+      -0.6234,
+      -0.8553,
+      -1.1645,
+      -1.5974,
+      -2.2468
+    ],
+    "treat_none_net_benefit": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}
